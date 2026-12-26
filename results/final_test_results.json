@@ -1,0 +1,397 @@
+{
+  "test_csv": "splits/test.csv",
+  "num_test_samples": 30000,
+  "evaluated_once": true,
+  "baselines": {
+    "majority_class": {
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "malicious_precision": 0.0,
+      "malicious_recall": 0.0,
+      "malicious_f1": 0.0,
+      "confusion_matrix": [
+        [
+          15000,
+          0
+        ],
+        [
+          15000,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Benign (0)",
+        "Malicious (1)"
+      ]
+    },
+    "logistic_regression_32x32": {
+      "accuracy": 0.9973666666666666,
+      "macro_f1": 0.9973666658210738,
+      "malicious_precision": 0.9979309884535807,
+      "malicious_recall": 0.9968,
+      "malicious_f1": 0.9973651735983724,
+      "confusion_matrix": [
+        [
+          14969,
+          31
+        ],
+        [
+          48,
+          14952
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Benign (0)",
+        "Malicious (1)"
+      ],
+      "roc_auc": 0.9995635466666667
+    }
+  },
+  "model_a": {
+    "best_seed_selected_on_val": 0,
+    "summary_mean_std": {
+      "test_loss": {
+        "mean": 0.344059,
+        "std": 0.048058,
+        "mean_std": "0.3441 ± 0.0481"
+      },
+      "accuracy": {
+        "mean": 0.851122,
+        "std": 0.014334,
+        "mean_std": "0.8511 ± 0.0143"
+      },
+      "macro_f1": {
+        "mean": 0.850277,
+        "std": 0.014048,
+        "mean_std": "0.8503 ± 0.0140"
+      },
+      "malicious_recall": {
+        "mean": 0.879333,
+        "std": 0.081835,
+        "mean_std": "0.8793 ± 0.0818"
+      },
+      "malicious_precision": {
+        "mean": 0.839292,
+        "std": 0.066038,
+        "mean_std": "0.8393 ± 0.0660"
+      }
+    },
+    "per_seed": [
+      {
+        "test_loss": 0.312381,
+        "accuracy": 0.863733,
+        "macro_f1": 0.863226,
+        "malicious_precision": 0.914212,
+        "malicious_recall": 0.8028,
+        "confusion_matrix": [
+          [
+            13870,
+            1130
+          ],
+          [
+            2958,
+            12042
+          ]
+        ],
+        "seed": 0
+      },
+      {
+        "test_loss": 0.399356,
+        "accuracy": 0.835533,
+        "macro_f1": 0.835342,
+        "malicious_precision": 0.814131,
+        "malicious_recall": 0.8696,
+        "confusion_matrix": [
+          [
+            12022,
+            2978
+          ],
+          [
+            1956,
+            13044
+          ]
+        ],
+        "seed": 1
+      },
+      {
+        "test_loss": 0.32044,
+        "accuracy": 0.8541,
+        "macro_f1": 0.852263,
+        "malicious_precision": 0.789534,
+        "malicious_recall": 0.9656,
+        "confusion_matrix": [
+          [
+            11139,
+            3861
+          ],
+          [
+            516,
+            14484
+          ]
+        ],
+        "seed": 2
+      }
+    ]
+  },
+  "model_b": {
+    "best_scenario_selected_on_val": "B3",
+    "best_seed_selected_on_val": 0,
+    "scenarios": {
+      "B1": {
+        "summary_mean_std": {
+          "test_loss": {
+            "mean": 0.453456,
+            "std": 0.000363,
+            "mean_std": "0.4535 ± 0.0004"
+          },
+          "accuracy": {
+            "mean": 0.791155,
+            "std": 0.000782,
+            "mean_std": "0.7912 ± 0.0008"
+          },
+          "macro_f1": {
+            "mean": 0.791112,
+            "std": 0.000793,
+            "mean_std": "0.7911 ± 0.0008"
+          },
+          "malicious_recall": {
+            "mean": 0.789511,
+            "std": 0.018297,
+            "mean_std": "0.7895 ± 0.0183"
+          },
+          "malicious_precision": {
+            "mean": 0.792339,
+            "std": 0.009484,
+            "mean_std": "0.7923 ± 0.0095"
+          }
+        },
+        "per_seed": [
+          {
+            "test_loss": 0.453861,
+            "accuracy": 0.791333,
+            "macro_f1": 0.79133,
+            "malicious_precision": 0.793683,
+            "malicious_recall": 0.787333,
+            "confusion_matrix": [
+              [
+                11930,
+                3070
+              ],
+              [
+                3190,
+                11810
+              ]
+            ],
+            "seed": 0
+          },
+          {
+            "test_loss": 0.453344,
+            "accuracy": 0.791833,
+            "macro_f1": 0.791773,
+            "malicious_precision": 0.782255,
+            "malicious_recall": 0.8088,
+            "confusion_matrix": [
+              [
+                11623,
+                3377
+              ],
+              [
+                2868,
+                12132
+              ]
+            ],
+            "seed": 1
+          },
+          {
+            "test_loss": 0.453162,
+            "accuracy": 0.7903,
+            "macro_f1": 0.790233,
+            "malicious_precision": 0.801079,
+            "malicious_recall": 0.7724,
+            "confusion_matrix": [
+              [
+                12123,
+                2877
+              ],
+              [
+                3414,
+                11586
+              ]
+            ],
+            "seed": 2
+          }
+        ]
+      },
+      "B2": {
+        "summary_mean_std": {
+          "test_loss": {
+            "mean": 0.002716,
+            "std": 0.001114,
+            "mean_std": "0.0027 ± 0.0011"
+          },
+          "accuracy": {
+            "mean": 0.999556,
+            "std": 0.000482,
+            "mean_std": "0.9996 ± 0.0005"
+          },
+          "macro_f1": {
+            "mean": 0.999556,
+            "std": 0.000482,
+            "mean_std": "0.9996 ± 0.0005"
+          },
+          "malicious_recall": {
+            "mean": 0.999555,
+            "std": 0.000713,
+            "mean_std": "0.9996 ± 0.0007"
+          },
+          "malicious_precision": {
+            "mean": 0.999555,
+            "std": 0.000253,
+            "mean_std": "0.9996 ± 0.0003"
+          }
+        },
+        "per_seed": [
+          {
+            "test_loss": 0.003885,
+            "accuracy": 0.999,
+            "macro_f1": 0.999,
+            "malicious_precision": 0.999266,
+            "malicious_recall": 0.998733,
+            "confusion_matrix": [
+              [
+                14989,
+                11
+              ],
+              [
+                19,
+                14981
+              ]
+            ],
+            "seed": 0
+          },
+          {
+            "test_loss": 0.001666,
+            "accuracy": 0.999867,
+            "macro_f1": 0.999867,
+            "malicious_precision": 0.999733,
+            "malicious_recall": 1.0,
+            "confusion_matrix": [
+              [
+                14996,
+                4
+              ],
+              [
+                0,
+                15000
+              ]
+            ],
+            "seed": 1
+          },
+          {
+            "test_loss": 0.002597,
+            "accuracy": 0.9998,
+            "macro_f1": 0.9998,
+            "malicious_precision": 0.999667,
+            "malicious_recall": 0.999933,
+            "confusion_matrix": [
+              [
+                14995,
+                5
+              ],
+              [
+                1,
+                14999
+              ]
+            ],
+            "seed": 2
+          }
+        ]
+      },
+      "B3": {
+        "summary_mean_std": {
+          "test_loss": {
+            "mean": 0.002285,
+            "std": 0.000703,
+            "mean_std": "0.0023 ± 0.0007"
+          },
+          "accuracy": {
+            "mean": 0.999789,
+            "std": 0.000117,
+            "mean_std": "0.9998 ± 0.0001"
+          },
+          "macro_f1": {
+            "mean": 0.999789,
+            "std": 0.000117,
+            "mean_std": "0.9998 ± 0.0001"
+          },
+          "malicious_recall": {
+            "mean": 0.999844,
+            "std": 0.000139,
+            "mean_std": "0.9998 ± 0.0001"
+          },
+          "malicious_precision": {
+            "mean": 0.999733,
+            "std": 0.000115,
+            "mean_std": "0.9997 ± 0.0001"
+          }
+        },
+        "per_seed": [
+          {
+            "test_loss": 0.001519,
+            "accuracy": 0.9999,
+            "macro_f1": 0.9999,
+            "malicious_precision": 0.9998,
+            "malicious_recall": 1.0,
+            "confusion_matrix": [
+              [
+                14997,
+                3
+              ],
+              [
+                0,
+                15000
+              ]
+            ],
+            "seed": 0
+          },
+          {
+            "test_loss": 0.002901,
+            "accuracy": 0.999667,
+            "macro_f1": 0.999667,
+            "malicious_precision": 0.9996,
+            "malicious_recall": 0.999733,
+            "confusion_matrix": [
+              [
+                14994,
+                6
+              ],
+              [
+                4,
+                14996
+              ]
+            ],
+            "seed": 1
+          },
+          {
+            "test_loss": 0.002436,
+            "accuracy": 0.9998,
+            "macro_f1": 0.9998,
+            "malicious_precision": 0.9998,
+            "malicious_recall": 0.9998,
+            "confusion_matrix": [
+              [
+                14997,
+                3
+              ],
+              [
+                3,
+                14997
+              ]
+            ],
+            "seed": 2
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+# Python önbellek ve derlenmiş dosyalar
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter geçici ve kontrol noktası dosyaları
+.ipynb_checkpoints/
+.jupyter/
+
+# Ortam değişkenleri ve gizli anahtarlar
+.env
+.env.*
+kaggle.json
+
+# Sanal ortamlar
+.venv/
+venv/
+env/
+
+# Veri seti ve sıkıştırılmış arşivler
+data/
+*.zip
+*.tar
+*.tar.gz
+*.tar.xz
+*.rar
+*.7z
+
+# Büyük model ağırlıkları ve checkpoint dosyaları
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Geçici dosyalar, günlükler ve işletim sistemi/IDE dosyaları
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.log
+.cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

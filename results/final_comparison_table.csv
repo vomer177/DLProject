@@ -1,0 +1,7 @@
+﻿Model,Eğitilebilir Param.,Toplam Param.,Dönem (en iyi/eğitilen),Dondurulan Katmanlar,Ort. Süre (sn),Val Macro-F1 (ort±SS),Test Accuracy (ort±SS),Test Macro-F1 (ort±SS),Test Malicious Recall (ort±SS),Test Malicious Precision (ort±SS)
+Baseline 1: Majority Class (Benign),0,0,-,Yok (Kural tabanlı),0.0,0.3333 (tek),0.5000 (tek),0.3333 (tek),0.0000 (tek),0.0000 (tek)
+Baseline 2: Logistic Regression (32×32),"1,025","1,025","- (lbfgs, 108 iter.)",Yok (Doğrusal model),8.8,0.9981 (tek),0.9974 (tek),0.9974 (tek),0.9968 (tek),0.9979 (tek)
+"Model A: SmallCNN (Sıfırdan, 3 tohum)","23,826","23,826","12/17, 7/12, 20/20",Yok (Sıfırdan),1793.9,0.8469 ± 0.0154,0.8511 ± 0.0143,0.8503 ± 0.0140,0.8793 ± 0.0818,0.8393 ± 0.0660
+Model B1: ResNet-18 Öznitelik Çıkarma (3 tohum),"1,026","11,177,538","19/20, 20/20, 20/20","Tüm omurga (conv1–layer4, BN eval)",151.9,0.7921 ± 0.0009,0.7912 ± 0.0008,0.7911 ± 0.0008,0.7895 ± 0.0183,0.7923 ± 0.0095
+Model B2: ResNet-18 Kısmi İnce Ayar (3 tohum),"8,394,754","11,177,538","3/8, 7/12, 7/12",conv1–layer3 (BN eval),918.3,0.9997 ± 0.0003,0.9996 ± 0.0005,0.9996 ± 0.0005,0.9996 ± 0.0007,0.9996 ± 0.0003
+Model B3: ResNet-18 Tam İnce Ayar (3 tohum),"11,177,538","11,177,538","20/20, 7/12, 6/11",Yok (Tüm katmanlar açık),2616.7,0.9999 ± 0.0001 *,0.9998 ± 0.0001 *,0.9998 ± 0.0001 *,0.9998 ± 0.0001 *,0.9997 ± 0.0001 *

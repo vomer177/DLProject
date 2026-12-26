@@ -1,0 +1,30 @@
+# FET312 Derin Öğrenme Final Projesi — DeepHub
+# Doğrulanmış ortam: Python 3.12, CUDA 12.6 (NVIDIA GeForce RTX 4060 Laptop GPU)
+# CUDA 12.6 PyTorch tekerlekleri için ek indeks:
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+# Derin Öğrenme
+torch==2.6.0+cu126
+torchvision==0.21.0+cu126
+
+# Veri İşleme ve Bilimsel Hesaplama
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.7.2
+pillow==13.0.0
+
+# Görselleştirme ve Yardımcılar
+matplotlib==3.11.2
+seaborn==0.13.2
+tqdm==4.70.2
+
+# Jupyter Notebook Çalıştırma Ortamı
+ipython==9.19.1
+ipykernel==7.4.0
+jupyterlab==4.7.0
+nbformat==5.11.1
+nbclient==0.11.0
+
+# Veri Seti İndirme (Google Colab / Kaggle otomasyonu için opsiyonel)
+# kagglehub>=0.3.0

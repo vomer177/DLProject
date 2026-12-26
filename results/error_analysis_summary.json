@@ -1,0 +1,48 @@
+{
+  "test_total": 30000,
+  "model_a_total_errors": 4088,
+  "model_a_fn": 2958,
+  "model_a_fp": 1130,
+  "model_b_total_errors": 3,
+  "model_b_fn": 0,
+  "model_b_fp": 3,
+  "both_correct": 25910,
+  "shared_errors": 1,
+  "shared_fn": 0,
+  "only_model_a_wrong": 4087,
+  "only_model_b_wrong": 2,
+  "error_jaccard": 0.000244,
+  "model_b_errors_also_wrong_in_a_ratio": 0.3333,
+  "model_b_error_files": [
+    {
+      "index": 369,
+      "filepath": "data/qr_codes/benign/benign/benign_8.png",
+      "true_label": 0,
+      "b_pred": 1,
+      "b_prob_malicious": 1.0,
+      "a_pred": 0,
+      "a_prob_malicious": 0.32253,
+      "also_wrong_in_a": false
+    },
+    {
+      "index": 11055,
+      "filepath": "data/qr_codes/benign/benign/benign_81323.png",
+      "true_label": 0,
+      "b_pred": 1,
+      "b_prob_malicious": 0.99999,
+      "a_pred": 1,
+      "a_prob_malicious": 0.64512,
+      "also_wrong_in_a": true
+    },
+    {
+      "index": 23104,
+      "filepath": "data/qr_codes/benign/benign/benign_81567.png",
+      "true_label": 0,
+      "b_pred": 1,
+      "b_prob_malicious": 1.0,
+      "a_pred": 0,
+      "a_prob_malicious": 0.31321,
+      "also_wrong_in_a": false
+    }
+  ]
+}

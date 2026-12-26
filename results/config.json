@@ -1,0 +1,108 @@
+{
+  "project": "FET312 Derin Öğrenme Final Projesi - QR Kod Sınıflandırma",
+  "group": "DeepHub",
+  "members": [
+    {
+      "name": "Furkan Anıl Kaya",
+      "student_id": "24040301036"
+    },
+    {
+      "name": "Yasin Ömer Vural",
+      "student_id": "24040301022"
+    }
+  ],
+  "seed": 42,
+  "num_classes": 2,
+  "class_to_label": {
+    "benign": 0,
+    "malicious": 1
+  },
+  "label_to_class": {
+    "0": "benign",
+    "1": "malicious"
+  },
+  "mean": [
+    0.584689255701724,
+    0.584689255701724,
+    0.584689255701724
+  ],
+  "std": [
+    0.4927755371045604,
+    0.4927755371045604,
+    0.4927755371045604
+  ],
+  "grayscale_mean": [
+    0.584689255701724
+  ],
+  "grayscale_std": [
+    0.4927755371045604
+  ],
+  "normalization": {
+    "computed_on": "splits/train.csv",
+    "leakage_free": true,
+    "num_train_images": 140000,
+    "total_pixels_per_channel": 23194002400,
+    "channels": [
+      "R",
+      "G",
+      "B"
+    ],
+    "mean": [
+      0.584689255701724,
+      0.584689255701724,
+      0.584689255701724
+    ],
+    "std": [
+      0.4927755371045604,
+      0.4927755371045604,
+      0.4927755371045604
+    ],
+    "grayscale_mean": [
+      0.584689255701724
+    ],
+    "grayscale_std": [
+      0.4927755371045604
+    ]
+  },
+  "splits": {
+    "train": "splits/train.csv",
+    "val": "splits/val.csv",
+    "test": "splits/test.csv",
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "counts": {
+      "train": 140000,
+      "val": 30000,
+      "test": 30000,
+      "total_clean": 200000
+    }
+  },
+  "dataset_audit": {
+    "raw_total": 200000,
+    "raw_per_class": {
+      "benign": 100000,
+      "malicious": 100000
+    },
+    "corrupt_removed": 0,
+    "cross_class_duplicate_md5s": 0,
+    "cross_class_duplicates_removed": 0,
+    "within_class_duplicates_removed": 0,
+    "total_duplicates_removed": 0,
+    "clean_total": 200000,
+    "clean_per_class": {
+      "benign": 100000,
+      "malicious": 100000
+    }
+  },
+  "environment": {
+    "python": "3.12.15",
+    "torch": "2.14.1+cu126",
+    "torchvision": "0.29.1+cu126",
+    "sklearn": "1.7.2",
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  }
+}

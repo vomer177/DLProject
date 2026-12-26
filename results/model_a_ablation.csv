@@ -1,0 +1,6 @@
+variant,description,trainable_params,best_epoch,final_train_loss,val_loss,val_acc,val_macro_f1,val_malicious_recall,elapsed_sec
+V1,"2 blok (16→32), BN yok, GAP",5154,5,0.692522,0.692075,0.524767,0.421342,0.102,221.1
+V2,"3 blok (16→32→64), BN yok, GAP",23714,5,0.691447,0.690634,0.528867,0.435952,0.123,223.7
+V3,"3 blok + BatchNorm, GAP  (= SmallCNN)",23826,5,0.661305,0.649144,0.663867,0.663358,0.625,227.8
+V4,"4 blok (16→32→64→128) + BN, GAP",97938,4,0.428892,0.704084,0.628667,0.571952,0.264667,224.4
+V5,"3 blok + BN, AdaptiveAvgPool(4×4)",25746,5,0.401535,0.332679,0.8619,0.861354,0.924667,211.3
