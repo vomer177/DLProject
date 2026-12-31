@@ -7,6 +7,9 @@
 - **Furkan Anıl Kaya** (`24040301036`)
 - **Yasin Ömer Vural** (`24040301022`)
 
+**Katkılar:**
+- **Furkan Anıl Kaya:** Veri bütünlüğü taraması, MD5 kontrolü, keşifsel analiz, temel sınıflandırıcılar (Defter 1); Model A mimari/ablation/hiperparametre denemeleri (Defter 2) ve yöntem bölümleri.
+
 ---
 
 ## 1. Proje Özeti ve Araştırma Sorusu
