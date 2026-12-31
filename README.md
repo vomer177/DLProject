@@ -62,6 +62,9 @@ data/
         └── malicious/     # 100.000 PNG
 ```
 
+**Seçenek C — GitHub Release (yedek/mirror):**  
+Veri setinin tamamı bu depoda bir [GitHub Release](https://github.com/vomer177/DLProject/releases/tag/v1.0-dataset) olarak da (`qr_dataset.zip`) yedeklenmiştir. Doğrudan indirme linki: [qr_dataset.zip](https://github.com/vomer177/DLProject/releases/download/v1.0-dataset/qr_dataset.zip)
+
 ---
 
 ## 3. Proje Klasör Yapısı
