@@ -3,6 +3,7 @@
 **Ders:** FET312 — Deep Learning (Derin Öğrenme) Final Projesi  
 **Grup:** DeepHub  
 **GitHub Deposu:** [https://github.com/vomer177/DLProject](https://github.com/vomer177/DLProject)  
+**Sunum Videosu:** [YouTube](https://youtu.be/VJkmb9A2hqU) · MP4 dosyası: [FET312_Sunum_Videosu.mp4](./FET312_Sunum_Videosu.mp4)  
 **Üyeler:**
 - **Furkan Anıl Kaya** (`24040301036`)
 - **Yasin Ömer Vural** (`24040301022`)
